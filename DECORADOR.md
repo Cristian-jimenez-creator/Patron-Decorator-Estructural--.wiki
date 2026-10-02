@@ -18,4 +18,6 @@ Decorador para validar contraseñas
 documentacion en un readme
 todos 3 deben hacer commit
 
-### "Funciones nuevas en pocas palabras"
+
+
+
