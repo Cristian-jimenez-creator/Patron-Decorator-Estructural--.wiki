@@ -12,6 +12,7 @@ Pasajes de vuelo (maleta más grande hay que pagar ósea una funcionalidad o dec
 
 ---
 
+url desplegada en la nuve instegrantes, git, 
 Decorador inyectar a clases o funciones
 Decorador para validar contraseñas
 
