@@ -1,1 +1,18 @@
-AÑADIR DECORADOR
+##AÑADIR DECORADOR
+
+---
+
+### Añadir nuevas funcionalidades
+
+---
+
+ejemplo: 
+pedido de un paquete (delicado o no) cualidades o características
+Pasajes de vuelo (maleta más grande hay que pagar ósea una funcionalidad o decorador)
+
+---
+
+Decorador inyectar a clases o funciones
+Decorador para validar contraseñas
+
+### "Funciones nuevas en pocas palabras"
